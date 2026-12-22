@@ -1,0 +1,5 @@
+order_no;order_date;customer_name;email;phone;brand;product_name;category;size;season;price;quantity;status
+1001;2026-12-20;Иван Петров;ivan@example.com;+7-900-111-22-33;Michelin;Michelin Primacy 4;Легковые;205/55 R16;Летняя;8200.00;4;Новый
+1002;2026-12-21;Анна Смирнова;anna@example.com;+7-900-222-33-44;Nokian;Nokian Hakkapeliitta 10;Легковые;195/65 R15;Зимняя;9900.00;4;В обработке
+1003;2026-12-21;Иван Петров;ivan@example.com;+7-900-111-22-33;Continental;ContiPremiumContact 6;Легковые;225/45 R17;Летняя;10500.00;2;Доставлен
+1004;2026-12-22;Олег Сидоров;oleg@example.com;+7-900-333-44-55;Bridgestone;Blizzak Ice;Внедорожники;215/60 R17;Зимняя;11200.00;4;Новый
